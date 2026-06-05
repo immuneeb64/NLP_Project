@@ -1,0 +1,8 @@
+# Ignore massive local model parameters and artifacts
+mental_health_transformer/
+distilbert_local/
+results/
+
+# Ignore Python compiler caches
+__pycache__/
+*.pyc
